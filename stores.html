@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#fbeee3">
+    <meta name="description" content="Find an Emberleaf tasting room in the sample store directory.">
+    <title>Find Us — Emberleaf</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <script src="pages.js" defer></script>
+  </head>
+  <body class="content-page" data-page="stores">
+    <header class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Emberleaf home">Emberleaf</a>
+      <nav aria-label="Main">
+        <a href="blends.html">Blends</a><a href="harvests.html">Harvests</a>
+        <a href="shopping.html">Shopping</a><a href="stores.html">Stores</a>
+      </nav>
+    </header>
+    <main class="page-main">
+      <p class="eyebrow">A place for a proper cup · 04</p>
+      <h1 class="page-title">Come on in.</h1>
+      <p class="page-intro">Search the sample directory for an Emberleaf tasting room. Pick a city to see the concept locations listed here.</p>
+      <form class="finder" data-store-finder role="search">
+        <label class="sr-only" for="store-city">Search sample locations by city</label>
+        <input id="store-city" type="search" placeholder="Try Portland, London, or Bengaluru" autocomplete="off">
+        <button class="search-button" type="submit">Find a tasting room</button>
+      </form>
+      <p class="store-status" data-store-status role="status" aria-live="polite">4 sample locations shown.</p>
+      <section class="content-grid" aria-label="Sample tasting room locations">
+        <article class="store-card" data-store-city="Portland"><span class="store-tag">Sample location</span><h3>Portland</h3><p>Autumn House · Pearl District</p><p>Daily, 10:00–18:00</p></article>
+        <article class="store-card" data-store-city="London"><span class="store-tag">Sample location</span><h3>London</h3><p>The Tea Room · Covent Garden</p><p>Daily, 10:00–18:00</p></article>
+        <article class="store-card" data-store-city="Bengaluru"><span class="store-tag">Sample location</span><h3>Bengaluru</h3><p>Garden Studio · Indiranagar</p><p>Daily, 10:00–18:00</p></article>
+        <article class="store-card" data-store-city="New York"><span class="store-tag">Sample location</span><h3>New York</h3><p>Harvest Counter · Brooklyn</p><p>Daily, 10:00–18:00</p></article>
+      </section>
+      <p class="page-intro">These are fictional sample listings for the Emberleaf concept—not real store addresses or opening hours.</p>
+    </main>
+    <footer class="page-footer">Made with warmth by <strong>Kamlesh Singh Kotwal</strong>.</footer>
+  </body>
+</html>

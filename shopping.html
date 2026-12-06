@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#fbeee3">
+    <meta name="description" content="Browse Emberleaf's seasonal tea collection.">
+    <title>Tea Shop — Emberleaf</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <script src="pages.js" defer></script>
+  </head>
+  <body class="content-page" data-page="shopping">
+    <header class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Emberleaf home">Emberleaf</a>
+      <nav aria-label="Main">
+        <a href="blends.html">Blends</a><a href="harvests.html">Harvests</a>
+        <a href="shopping.html">Shopping <span class="cart-count" data-cart-count hidden>0</span></a>
+        <a href="stores.html">Stores</a>
+      </nav>
+    </header>
+    <main class="page-main">
+      <p class="eyebrow">The tea shop · 03</p>
+      <h1 class="page-title">Bring autumn<br>to your table.</h1>
+      <p class="page-intro">A small collection for long afternoons, slow mornings, and the in-between moments. Add a tin to your bag to try the shop interaction.</p>
+      <p class="cart-status" data-cart-status role="status" aria-live="polite"></p>
+      <section class="content-grid" aria-label="Tea shop products">
+        <article class="product-card">
+          <div class="product-art" aria-hidden="true"><div class="tea-tin"></div></div>
+          <div class="product-details"><h3>Autumn No. 1</h3><span class="product-price">$18</span><p>Signature black tea with rose, peel, and warming spice. 80 g.</p></div>
+          <button class="button" type="button" data-add-to-bag data-product-name="Autumn No. 1">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <div class="product-art" aria-hidden="true"><div class="tea-tin"></div></div>
+          <div class="product-details"><h3>Rose at Dusk</h3><span class="product-price">$16</span><p>Fragrant rose petals with mellow black tea. 70 g.</p></div>
+          <button class="button" type="button" data-add-to-bag data-product-name="Rose at Dusk">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <div class="product-art" aria-hidden="true"><div class="tea-tin"></div></div>
+          <div class="product-details"><h3>Golden Peel</h3><span class="product-price">$16</span><p>Bright orange peel and a lively, warming finish. 70 g.</p></div>
+          <button class="button" type="button" data-add-to-bag data-product-name="Golden Peel">Add to bag</button>
+        </article>
+      </section>
+      <p class="page-intro">This is a visual demo: adding items updates the on-page bag count; checkout and payment are not connected.</p>
+    </main>
+    <footer class="page-footer">Made with warmth by <strong>Kamlesh Singh Kotwal</strong>.</footer>
+  </body>
+</html>

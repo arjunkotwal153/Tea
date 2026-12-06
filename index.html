@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#fbeee3">
+    <meta name="description" content="Emberleaf — a scroll-driven autumn tea story.">
+    <title>Emberleaf — Taste Autumn</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://images.higgs.ai">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a class="brand" href="#home" data-scene-state="0" aria-label="Emberleaf home">Emberleaf</a>
+      <nav aria-label="Main">
+        <a href="blends.html">Blends</a>
+        <a href="harvests.html">Harvests</a>
+        <a href="shopping.html">Shopping</a>
+        <a href="stores.html">Stores</a>
+      </nav>
+    </header>
+
+    <main>
+      <div id="track" aria-hidden="true"></div>
+      <section id="stage" aria-label="Emberleaf autumn tea story">
+        <div class="scene-layer scene-sky" id="bgSky"></div>
+        <div class="scene-layer scene-field" id="bgField"></div>
+        <div class="scene-layer scene-product" id="bgProd"></div>
+        <h1 class="scene-layer headline" id="headline"><span>TASTE</span><span>AUTUMN</span></h1>
+        <div class="scene-layer blends" id="blends" aria-hidden="true">BLENDS</div>
+        <div class="scene-layer wordmark" id="mark" aria-hidden="true">Emberleaf</div>
+        <canvas class="scene-layer dunes" id="dunes" aria-hidden="true"></canvas>
+        <div id="ingredients" class="scene-layer ingredient-group" aria-hidden="true"></div>
+        <div id="labels" class="scene-layer label-group" aria-hidden="true"></div>
+        <canvas class="scene-layer flower flower-left" id="fl_l" aria-hidden="true"></canvas>
+        <canvas class="scene-layer flower flower-right" id="fl_r" aria-hidden="true"></canvas>
+        <canvas class="scene-layer funnel" id="funnel" aria-hidden="true"></canvas>
+        <div class="scene-layer sprite drop" id="drop" aria-hidden="true"></div>
+        <div id="products" class="scene-layer product-group" aria-hidden="true"></div>
+        <div id="asset-error" class="asset-error" role="status" hidden></div>
+        <p class="sr-only" id="story-description">
+          Scroll through the autumn harvest, six tea ingredients, a blending funnel, and the Emberleaf tea collection.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

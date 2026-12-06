@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title description">
+  <title id="title">Emberleaf — Taste Autumn</title>
+  <desc id="description">An animated three-dimensional illustration of three tea tins on warm stone plinths, framed by autumn tea hills.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#fff5ec"/>
+      <stop offset="1" stop-color="#f1c6a9"/>
+    </linearGradient>
+    <linearGradient id="cream" x2="1" y2=".3">
+      <stop stop-color="#ead8bd"/>
+      <stop offset=".48" stop-color="#fff0d9"/>
+      <stop offset="1" stop-color="#c5a889"/>
+    </linearGradient>
+    <linearGradient id="clay" x2="1" y2=".3">
+      <stop stop-color="#a84f36"/>
+      <stop offset=".48" stop-color="#d47a54"/>
+      <stop offset="1" stop-color="#853b2a"/>
+    </linearGradient>
+    <linearGradient id="apricot" x2="1" y2=".3">
+      <stop stop-color="#c96f4d"/>
+      <stop offset=".48" stop-color="#f0a178"/>
+      <stop offset="1" stop-color="#a9553c"/>
+    </linearGradient>
+    <linearGradient id="stone" x2="0" y2="1">
+      <stop stop-color="#f6e5d4"/>
+      <stop offset="1" stop-color="#c9aa8e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dy="9"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="420" rx="26" fill="url(#sky)"/>
+  <path d="M0 245c128-72 205-22 321-69 114-47 175-12 275-44 152-49 256-29 404 30v258H0Z" fill="#c98455" opacity=".8"/>
+  <path d="M0 294c130-57 218-18 352-47 157-34 235-9 368-37 116-24 204 0 280 23v187H0Z" fill="#81533d"/>
+  <path d="M0 342c144-32 233-18 367-27 192-13 336-7 633-24v129H0Z" fill="#5a2e1f" opacity=".88"/>
+  <text x="54" y="82" fill="#5a2e1f" font-family="Georgia,serif" font-size="16" letter-spacing="5">EMBERLEAF  /  HARVEST NO. 01</text>
+  <text x="54" y="142" fill="#c8653f" font-family="Georgia,serif" font-size="54" letter-spacing="2">TASTE AUTUMN</text>
+  <text x="57" y="172" fill="#5a2e1f" font-family="Georgia,serif" font-size="15" letter-spacing="3">A BLEND OF THE SEASON</text>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="669" cy="359" rx="260" ry="24" fill="#4a281d" opacity=".24"/>
+    <g>
+      <path d="M494 295h146l-12 66H506Z" fill="url(#stone)"/>
+      <path d="M506 361h122l-7 9H500Z" fill="#af9077"/>
+      <path d="M431 232c0-15 33-27 73-27s73 12 73 27v96c0 14-33 26-73 26s-73-12-73-26Z" fill="url(#cream)"/>
+      <ellipse cx="504" cy="232" rx="73" ry="25" fill="#e8d2b2"/>
+      <ellipse cx="504" cy="232" rx="56" ry="16" fill="#fff3df"/>
+      <g fill="#b08b59" transform="translate(504 275)">
+        <path d="M0-20c-4-18-20-26-31-18 2 14 13 22 31 18Zm1 1c3-18 20-26 31-18-2 14-13 22-31 18ZM0-16c-7 9-7 22 0 30 7-8 7-21 0-30Z"/>
+        <path d="M-1-12v29" fill="none" stroke="#8e6e47" stroke-width="2"/>
+      </g>
+    </g>
+    <g>
+      <path d="M644 258h169l-14 112H658Z" fill="url(#stone)"/>
+      <path d="M658 370h141l-8 10H650Z" fill="#af9077"/>
+      <path d="M671 190c0-18 37-31 82-31s82 13 82 31v108c0 18-37 32-82 32s-82-14-82-32Z" fill="url(#clay)"/>
+      <ellipse cx="753" cy="190" rx="82" ry="29" fill="#b85d42"/>
+      <ellipse cx="753" cy="190" rx="63" ry="18" fill="#df9874"/>
+      <g fill="#f3cf92" transform="translate(753 247) scale(1.2)">
+        <path d="M0-20c-4-18-20-26-31-18 2 14 13 22 31 18Zm1 1c3-18 20-26 31-18-2 14-13 22-31 18ZM0-16c-7 9-7 22 0 30 7-8 7-21 0-30Z"/>
+        <path d="M-1-12v29" fill="none" stroke="#b18654" stroke-width="2"/>
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M819 295h143l-12 66H831Z" fill="url(#stone)"/>
+      <path d="M831 361h119l-7 9H825Z" fill="#af9077"/>
+      <path d="M813 232c0-15 33-27 73-27s73 12 73 27v96c0 14-33 26-73 26s-73-12-73-26Z" fill="url(#apricot)"/>
+      <ellipse cx="886" cy="232" rx="73" ry="25" fill="#d98762"/>
+      <ellipse cx="886" cy="232" rx="56" ry="16" fill="#f4b38e"/>
+      <g fill="#f3cf92" transform="translate(886 275)">
+        <path d="M0-20c-4-18-20-26-31-18 2 14 13 22 31 18Zm1 1c3-18 20-26 31-18-2 14-13 22-31 18ZM0-16c-7 9-7 22 0 30 7-8 7-21 0-30Z"/>
+        <path d="M-1-12v29" fill="none" stroke="#b18654" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+
+  <g fill="#f0c77f" opacity=".8">
+    <circle cx="385" cy="210" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="925" cy="125" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="572" cy="112" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
